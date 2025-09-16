@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Country App2</string>
+    <array name="presinsi">
+        <item>Hadir Tepat Waktu</item>
+        <item>Sakit</item>
+        <item>Terlambat</item>
+        <item>Izin</item>
+    </array>
+</resources>
